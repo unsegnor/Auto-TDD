@@ -1,4 +1,4 @@
-FROM node:26.12.0
+FROM node:26.15.0
 
 # Update npm
 RUN npm i -g npm@9.6.5
